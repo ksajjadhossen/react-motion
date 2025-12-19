@@ -1,9 +1,20 @@
 import "./App.css";
+import ButtonTap from "./components/ButtonTap";
+import KeyFrame from "./components/Keyframe";
+import Simple from "./components/simple";
+import TextMotion from "./components/TextMotion";
+import TransitionType from "./components/TransitionType";
+import Variants from "./components/Variants";
 
 function App() {
   return (
     <>
-      <h1 class="text-3xl font-bold underline">Hello world!</h1>
+      {/* <Simple></Simple> */}
+      {/* <KeyFrame></KeyFrame> */}
+      {/* <ButtonTap></ButtonTap> */}
+      {/* <TextMotion></TextMotion> */}
+      {/* <TransitionType></TransitionType> */}
+      <Variants></Variants>
     </>
   );
 }
